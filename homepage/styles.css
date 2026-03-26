@@ -1,0 +1,46 @@
+#home {
+    test.align: left;
+    text-indent: 20px;
+    background-image: url("Tribeca.jpg");
+    height: 100vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#home h1 {
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, .8);
+    margin-top: 200px;
+    text-align: center;
+}
+
+#essay {
+    text-align: left;
+    text-indent: 20px;
+}
+
+#essay h1 {
+    text-align: center;
+}
+
+#activities {
+    test.align: left;
+    text-indent: 20px;
+    background-image: url("mall.jpeg");
+    height: 100vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#activities h1 {
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, .8);
+    margin-top: 200px;
+    text-align: left;
+}
+
+#activities ul {
+    color: white;
+}
